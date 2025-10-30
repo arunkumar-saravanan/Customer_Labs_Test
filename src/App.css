@@ -1,0 +1,30 @@
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f7f9fc;
+  margin: 0;
+  padding: 0;
+}
+
+.app-container {
+  text-align: center;
+  padding-top: 100px;
+}
+
+.blue-box {
+  background-color: #e6f0ff;
+  border: 1px solid #91caff;
+  padding: 12px;
+  border-radius: 6px;
+  margin-top: 16px;
+}
+
+.add-link {
+  color: #1677ff;
+  cursor: pointer;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+.add-link:hover {
+  text-decoration: underline;
+}
